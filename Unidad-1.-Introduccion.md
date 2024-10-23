@@ -101,9 +101,9 @@ Las operaciones aritmeticas que pueden hacerse entre las las columnas se realiza
 ![image](https://github.com/user-attachments/assets/89a449b0-5299-444e-a89f-4f584baac0f7)
 
 En el siguiente ejemplo se muestra claramente la presedencial de operaciones.
-
-**SELECT invoice_id, invoice_id+7*3 AS "producto primero", (invoice_id+7)*3 as "Primero suma" from invoices;**
-
+````
+SELECT invoice_id, invoice_id+7*3 AS "producto primero", (invoice_id+7)*3 as "Primero suma" from invoices;**
+````
 La salida es la iguiente
 
 ![image](https://github.com/user-attachments/assets/7796ee43-3fce-4bfc-bce1-807341a57c2e)
