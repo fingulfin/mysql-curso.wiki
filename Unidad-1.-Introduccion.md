@@ -35,6 +35,11 @@ En la version mas basica del SELECT seguido de este se escriben la o las columna
 
 
 Las clausulas **WHERE, ORDER BY, LIMIT** son opcionales.
+* El SELECT siempre va a compañado del FROM 
+* la clausula WHERE es usada para **filtrar** las filas mostradas, de tal manera que solo se muestre las filas que cumplen con la condicion del WHERE.
+El  WHERE consta de una o mas **expresiones booleanas**.
+* La clausula ORDER BY, nos va a ordenar los resultados de acuerdo al criterio  escrito.
+* La clausula LIMIT nos va a delimitar al numero que se indique en el.
 
 
 **Ejercicio**
