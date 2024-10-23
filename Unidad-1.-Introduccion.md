@@ -108,6 +108,8 @@ La salida es la iguiente
 
 ![image](https://github.com/user-attachments/assets/7796ee43-3fce-4bfc-bce1-807341a57c2e)
 
+## Comando **CONCAT**
+
 
 
 
