@@ -77,4 +77,17 @@ select customer_first_name,
 
 ````
 
+## Operaciones basicas con SELECT
+
+Se pueden realizar algunas operaciones basicas con la sentencie SELECT, como por ejemplo sumatorias de columnas como en el siguiente ejemplo.
+
+   **SELECT payment_total + credit_total, invoice_date from invoices;**
+
+Por la salida que obtenemos en el  encabezado de la columna aparece cada nombe de columna  unidas con el nombre del signo *+*, esto resulta poco practico, por ello se usa un alias anteponiendo la clausula **AS**,  que se coloca inmediatamente despues de la declaracion de las columnas a sumar y la clausula **AS**, como se muestra a continuacion.
+
+**SELECT payment_total + credit_total AS suma_total, invoice_date from invoices;**
+
+
+
+
 
