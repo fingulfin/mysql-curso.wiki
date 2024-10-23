@@ -90,7 +90,7 @@ Por la salida que obtenemos en el  encabezado de la columna aparece cada nombe d
 
 Como observas en el enbacezado  ya se muestra en el titulo de la columna **suma_total**, no podemos poner **Suma total** porque no se acepta espacios en un nombre, sin embargo podemos ponerlo entre comillas dobles si deseamos que aparezca un titulo con dos o mas palabras , como se muestra a continuacion.
 
-** SELECT payment_total + credit_total AS " Suma Total a pagar", invoice_date from invoices;**
+**SELECT payment_total + credit_total AS " Suma Total a pagar", invoice_date from invoices;**
 
 **Nota**: Se puede usar el alias con la palabra **AS** para cualquier columa si es que deseamos cambiar el nombre que se muestre  en la ejecucion del SELECT.
 
