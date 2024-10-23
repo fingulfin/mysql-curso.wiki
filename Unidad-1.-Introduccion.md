@@ -52,10 +52,8 @@ El siguiente select no muestra  tres columnas seguidas del invoice_total ordenan
 
 
 
+## Ejercicios
 
-
-
-**Ejercicio**
 1. Mostrar todas las columnas de la tabla **customers**
 2. Mostrar ahora el nombre, el apellido paterno y el telefono
 3. Mostrar ahora el nombre, el apellido paterno y el telefono y ordenar por nombre
