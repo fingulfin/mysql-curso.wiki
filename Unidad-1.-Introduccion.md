@@ -41,6 +41,14 @@ El  WHERE consta de una o mas **expresiones booleanas**.
 * La clausula ORDER BY, nos va a ordenar los resultados de acuerdo al criterio  escrito.
 * La clausula LIMIT nos va a delimitar al numero que se indique en el.
 
+**Ejemplos**
+El siguiente select nos muestra todos los datos de la tabla **invoices**
+**SELECT * FROM invoices;**
+El siguiente select no muestra  tres columnas seguidas del invoice_total ordenando de forma desendente por esa columna de la misma tabla **invoices**
+**SELECT invoice_number, invoice_date, invoice_total FROM invoices ORDER BY invoice_total DESC;**
+
+
+
 
 **Ejercicio**
 1. Mostrar todas las columnas de la tabla **customers**
