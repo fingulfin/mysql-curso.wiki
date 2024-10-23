@@ -26,5 +26,14 @@ select * from items;
 ````
 Se deben mostrar las tablas  y los datos que tienen. Las sentencias **explain** y **describe** son equivalentes, puedes usar una u otra. Para tener informacion de alguna sentencia SQL puedes consultar [el manual oficial](https://dev.mysql.com/doc/refman/8.4/en/) .
 
+## La sentencia **SELECT**
+La sentencia **SELECT** cuenta con 5 clausulas como se muestra en la siguiente imagen
+
+![image](https://github.com/user-attachments/assets/d417316f-408e-4c66-b495-d33049062682)
+
+En la version mas basica del SELECT seguido de este se escriben la o las columnas a mostra seguidas de la clausula FROM  y despues el nombre de la tabla. Cuando se quieren mostrar todas las columnas se usa ***** en lugar del nombre de cada columna.
+
+**Ejercicio**
+1. Mostrar todas las columnas de la tabla **customers**
 
 
