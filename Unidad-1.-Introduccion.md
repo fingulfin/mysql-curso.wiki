@@ -86,6 +86,8 @@ Se pueden realizar algunas operaciones basicas con la sentencie SELECT, como por
 Por la salida que obtenemos en el  encabezado de la columna aparece cada nombe de columna  unidas con el nombre del signo *+*, esto resulta poco practico, por ello se usa un alias anteponiendo la clausula **AS**,  que se coloca inmediatamente despues de la declaracion de las columnas a sumar y la clausula **AS**, como se muestra a continuacion.
 
 **SELECT payment_total + credit_total AS suma_total, invoice_date from invoices;**
+
+
 ![image](https://github.com/user-attachments/assets/da2ffd91-5c40-441c-a0d0-9d34a4cdd5dd)
 
 Como observas en el enbacezado  ya se muestra en el titulo de la columna **suma_total**, no podemos poner **Suma total** porque no se acepta espacios en un nombre, sin embargo podemos ponerlo entre comillas dobles si deseamos que aparezca un titulo con dos o mas palabras , como se muestra a continuacion.
