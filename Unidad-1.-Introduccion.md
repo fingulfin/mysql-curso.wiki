@@ -24,6 +24,7 @@ select * from items;
 
 
 ````
-Se deben mostrar las tablas  y los datos que tienen. Las sentencias **explain** y **describe** son equivalentes, puedes usar una u otra.
+Se deben mostrar las tablas  y los datos que tienen. Las sentencias **explain** y **describe** son equivalentes, puedes usar una u otra. Para tener informacion de alguna sentencia SQL puedes consultar [el manual oficial](https://dev.mysql.com/doc/refman/8.4/en/) .
+
 
 
