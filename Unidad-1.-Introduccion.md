@@ -35,5 +35,26 @@ En la version mas basica del SELECT seguido de este se escriben la o las columna
 
 **Ejercicio**
 1. Mostrar todas las columnas de la tabla **customers**
+2. Mostrar ahora el nombre, el apellido paterno y el telefono
+3. Mostrar ahora el nombre, el apellido paterno y el telefono y ordenar por nombre
+4. Mostrar ahora el nombre, el apellido paterno y el telefono y ordenar por nombre, limitar a los primeros 5  de la busqueda,
+
+
+
+````
+select * from customers;
+
+select customer_first_name, 
+       customer_last_name, customer_phone
+	   from customers;
+
+select customer_first_name, 
+       customer_last_name, customer_phone
+	   from customers order by customer_first_name;
+select customer_first_name, 
+       customer_last_name, customer_phone
+	   from customers order by customer_first_name limit 5;
+
+````
 
 
