@@ -96,6 +96,12 @@ Como observas en el enbacezado  ya se muestra en el titulo de la columna **suma_
 
 **Nota**: Se puede usar el alias con la palabra **AS** para cualquier columa si es que deseamos cambiar el nombre que se muestre  en la ejecucion del SELECT.
 
+Las operaciones aritmeticas que pueden hacerse entre las las columnas se realizan  de acuerdo a la siguiente tabla de presedencia aritmetica.
+
+![image](https://github.com/user-attachments/assets/89a449b0-5299-444e-a89f-4f584baac0f7)
+
+
+
 
 
 
