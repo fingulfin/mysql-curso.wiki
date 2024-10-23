@@ -33,6 +33,10 @@ La sentencia **SELECT** cuenta con 5 clausulas como se muestra en la siguiente i
 
 En la version mas basica del SELECT seguido de este se escriben la o las columnas a mostra seguidas de la clausula FROM  y despues el nombre de la tabla. Cuando se quieren mostrar todas las columnas se usa ***** en lugar del nombre de cada columna.
 
+
+Las clausulas **WHERE, ORDER BY, LIMIT** son opcionales.
+
+
 **Ejercicio**
 1. Mostrar todas las columnas de la tabla **customers**
 2. Mostrar ahora el nombre, el apellido paterno y el telefono
